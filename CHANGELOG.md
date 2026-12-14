@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.15] — 2026-12-14
+
+### Changed
+- DSH core updates reuse git objects from the nearest installed core and the local pnpm store.
+
+### Fixed
+- A failed clone or fetch removes the target it created so the update can be retried.
+- The POSIX installer reports a failed step instead of continuing to the completion marker.
+
 ## [0.1.14] — 2026-11-26
 
 ### Fixed
